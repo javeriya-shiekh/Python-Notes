@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Python</h1>
+    <h2>What is Python?</h2>
+    <p>Python is a high-level, interpreted programming language known for its readability and simplicity.</p>
+    <h2>History of Python</h2>
+    <ul>
+        <li>Python was created by Guido van Rossum and first released in 1991.</li>
+    <li>Named after the British comedy group Monty Python.</li>
+    <li>Python's design emphasizes code readability with its elegant and easy-to-learn syntax.</li>
+    <li>Gained popularity in the 2000s due to its versatility and powerful libraries.</li>
+    </ul>
+    <h2>Key Features of Python</h2>
+    <dl>
+        <dt>Easy to Learn</dt>
+        <dd>Python's simple and readable syntax makes it accessible to beginners.</dd>
+        <dt>Interpreted</dt>
+        <dd>Python code is executed line by line, which makes debugging easier.</dd>
+        <dt>Dynamically Typed</dt>
+        <dd>Variables do not require an explicit declaration of data types</dd>
+        <dt>Large Standard Library</dt>
+        <dd>Python comes with a vast standard library that includes modules for everything from web development to data analysis.</dd>
+        <dt>Platform Independent</dt>
+    </dl>
+    <h2>Python Applications</h2>
+    <p>Python is a versatile and powerful programming language that is used in a wide range of fields. Here are some of the main applications of Python:</p>
+    <dl>
+        <dt>Web Development</dt>
+        <dd>Python frameworks like Django and Flask are used to build dynamic web applications.</dd>
+        <dt>Data Science</dt>
+        <dd>Python is used for data analysis, visualization, and working with large datasets using libraries like NumPy, pandas, and Matplotlib.</dd>
+        <dt>Artificial Intelligence</dt>
+        <dd>Python powers Al and machine learning projects with libraries such as TensorFlow, Keras, and scikit-learn.</dd>
+        <dt>Automation</dt>
+        <dd>Python is used to write scripts that automate routine and repetitive tasks.</dd>
+        <dt>Cybersecurity</dt>
+        <dd>Python is used in cybersecurity to develop tools for penetration testing, malware analysis, and security automation.</dd>
+        <dt>Software Development</dt>
+        <dd>Python is used for developing all sorts of software including desktop applications, games, and more.</dd>
+        <dt>Portboe</dt>
+        <dd> Python programs can run on different operating systems with little or no modification.</dd>
+    </dl>
+    <h2>Installing Python & First Python Program</h2>
+    <h2>How to Install Python?</h2>
+    <ul>
+        <li>Visit the official website - python.org</li>
+        <li>Download the latest version of Python for your operating system.</li>
+        <li>Run the installer and follow the instructions.</li>
+        <li>Make sure to check "Add Python to PATH" during installation.</li>
+        <li>Verify installation by opening terminal/command prompt and typing:
+            <br>
+            python - version
+        </li>
+    </ul>
+    <h2>Python IDEs & Editors</h2>
+    <ul>
+        <li>IDLE - Built-in Python IDE</li>
+        <li>Jupyter Notebook - For Data Science</li>
+        <li>VS Code - Popular code editor</li>
+        <li>Google Colab - Online Python Editor</li>
+        <li>PyCharm - Advanced IDE for Python</li>
+    </ul>
+    <h2>Your First Python Program</h2>
+    <ul>
+        <li>Open IDLE or any Python editor.</li>
+        <li>Write the following code:
+            <br>
+            print ("Hello, World!")
+        </li>
+        <li>Save the file with py extension (e.g., first.py)</li>
+        <li>Run the program by pressing F5 or clicking Run.</li>
+    </ul>
+    <h2>Output:</h2>
+    <p>Hello, World!</p>
+    <p>Python is case-sensitive and uses indentation to define blocks of code.</p>
+    <h2>Basic Python Syntax</h2>
+    <ul>
+        <li>Python syntax is case sensitive., so "Variable" and "variable" would be different.</li>
+        <li>Variables are created when they are first assigned a value: e.g. x = 5 .</li>
+        <li>Python uses the print() function to output text to the screen: e.g. print ("Hello").</li>
+        <li>Comments start with the # symbol. They are used for adding notes in the code and are ignored by the Python interpreter.</li>
+        <li>Strings can be enclosed in single quotes ('Hello'), double quotes ("Hello"), or triple quotes ('''Hello''' or """ Hello"""").</li>
+        <li>Statements are ended with a newline, not a semicolon.</li>
+    </ul>
+    <h2>Indentation in Python</h2>
+    <ul>
+        <li>Python uses indentation to define the structure of the code.</li>
+        <li>Code blocks are indented to show they belong to an outer statement.</li>
+        <li>Indentation is typically 4 spaces.</li>
+        <li>Proper indentation is crucial in Python as it uses indentation to identify code blocks. Incorrect indentation will result in an error.</li>
+    </ul>
+    <h2>Python Variables:</h2>
+    <ul>
+        <li>Variables are containers for storing data values.</li>
+        <li>You don't need to declare the data type of a variable.</li>
+        <li>Variables are created the moment you assign a value to them: x = 5</li>
+        <li>
+            Rules for variable names:
+            <ul>
+                <li>Must start with a letter or underscore (_)</li>
+                <li>Can contain letters, numbers, and underscores</li>
+                <li>Cannot start with a number or use special characters (e.g., $, %).</li>
+            </ul>
+        </li>
+        <li>Variable names are case-sensitive: age and Age are different variables.</li>
+    </ul>
+    <h2>Python Data Types:</h2>
+    <p>Python has several built-in data types. Data types define the kind of value a variable can hold. Here are the most common ones:</p>
+    <table>
+        <tr>
+            <th>Data Type</th>
+            <th>Description</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <th>Numbers</th>
+            <td>Integers, floating-point numbers</td>
+            <td>x = 5, y = 3.14, z = -10</td>
+        </tr>
+        <tr>
+            <th>Strings</th>
+            <td>Sequences of characters.</td>
+            <td>name = "Alice"</td>
+        </tr>
+        <tr>
+            <th>Lists</th>
+            <td>Ordered, mutable collection</td>
+            <td>numbers = [1,2,3,4,5]</td>
+        </tr>
+        <tr>
+            <th>Tuples</th>
+            <td>Ordered, immutable collection</td>
+            <td>coordinates = (10,20)</td>
+        </tr>
+        <tr>
+            <th>Dictionaries</th>
+            <td>Key-value pairs</td>
+            <td>person = ("name: "Alice", age: 25)</td>
+        </tr>
+    </table>
+    <p>Mutable means changeable. Immutable means unchangeable.</p>
+    <h2>Arithmetic Operators:</h2>
+    <p>Arithmetic operators are used to perform basic mathematical operations.</p>
+    <h2>Assignment Operators:</h2>
+    <p>Assignment operators are used to assign values to variables.</p>
+    <p>Modulus (%) returns the remainder of the division.</p>
+    <h2>Comparison Operators:</h2>
+    <p>Comparison operators are used to compare two values and return a Boolean result (True or False).</p>
+    <h2>Logical Operators:</h2>
+    <p>Logical operators are used to combine conditional statements.</p>
+    <h2>Conditional Statements in Python:</h2>
+    <ul>
+        <li>Conditional statements in Python are used to execute code based on specific conditions.</li>
+        <li>They include the if, elif and else statements.</li>
+        <li>
+            The syntax is:
+                <div>
+                    <h3>if statement:</h3>
+                    <pre>
+                        if condition:
+                            #code to execute
+                    </pre>
+                </div>
+                <div>
+                    <h3>if-elif-else statement:</h3>
+                    <pre>
+                        if condition:
+                            # code to execute
+                        elif condition:
+                            #code to execute
+                        else:
+                            #code to execute
+                    </pre>
+                </div>
+        </li>
+    </ul>
+    <h2>Using the if Statement:</h2>
+    <p>The if statement lets you execute a block of code if a specified condition is True.</p>
+    <h2>Using the if-elif-else Statement:</h2>
+    <ul>
+        <li>The if-elif-else statement is used to check multiple conditions.</li>
+        <li>The elif statement lets you check additional conditions if the first condition is False.</li>
+    </ul>
+   <h2>Loops in Python:</h2>
+    <ul>
+        <li>Loops are used to repeat a block of code multiple times.</li>
+        <li>In Python, there are two primary loops: the for loop and the while loop.</li>
+        <li>Each loop is used in different scenarios.</li>
+    </ul>
+    <h2>The for Loop:</h2>
+    <ul>
+        <li>The for loop is used for iterating over a sequence (eg., list, tuple, string).</li>
+        <li>The for loop iterates over each item in the 'sequence'  and executes the block of code inside the loop.</li>
+        <li>The for loop iterates over each item in the condition inside the loop (count += 1).</li>
+    </ul>
+    <h2>The while Loop:</h2>
+    <p>The while loop continues to execute as long as a specified condition is True.</p>
+    <h2>Functions in Python:</h2>
+    <ul>
+        <li>A function is a block of code that performs a specific task and can be reused.</li>
+        <li>Functions help in organizing and managing code efficiently.</li>
+        <li>Python functions are defined using the def keyword.</li>
+        <li>Functions improve code reusability.</li>
+    <li>Help in breaking the program into smaller parts.</li>
+    <li>Make code easier to read and maintain.</li>
+    </ul>
+    <h2>Defining a Function:</h2>
+    <ul>
+        <li>A function is defined using the def keyword, followed by the function name, parentheses, and a colon.</li>
+        <li>Parameters are optional.</li>
+        <li>The return keyword is used to send a value back from the function</li>
+    </ul>
+    <h2>Calling a Function:</h2>
+    <ul>
+        <li>Once a function is defined, you can call it by using the function name followed by parentheses.</li>
+        <li>If the function has parameters, you provide values called arguments inside the parentheses.</li>
+        <li>An argument is the value that is passed to the function when it is called.</li>
+    </ul>
+    
+
+
+    <!-- new -->
+    <table>
+        <tr>
+            <td>int</td>
+            <td>Integer numbers</td>
+        </tr>
+        <tr>
+            <td>float</td>
+            <td>Decimal numbers</td>
+        </tr>
+        <tr>
+            <td>str</td>
+            <td>String of characters</td>
+        </tr>
+        <tr>
+            <td>bool</td>
+            <td>Boolean values (True or False)</td>
+        </tr>
+        <tr>
+            <td>list</td>
+            <td>Ordered, mutable collection</td>
+        </tr>
+        <tr>
+            <td>tuple</td>
+            <td>Ordered, immutable collection</td>
+        </tr>
+        <tr>
+            <td>set</td>
+            <td>Unordered, unique elements</td>
+        </tr>
+        <tr>
+            <td>dict</td>
+            <td>Key-value pairs</td>
+        </tr>
+    </table>
+    <h2>Example:</h2>
+    <table>
+        <tr>
+            <td>x = 10</td>
+            <td># int</td>
+        </tr>
+        <tr>
+            <td>y = 3.14</td>
+            <td># float</td>
+        </tr>
+        <tr>
+            <td>name = "Sagar"</td>
+            <td># str</td>
+        </tr>
+        <tr>
+            <td>is_valid = True</td>
+            <td># bool</td>
+        </tr>
+        <tr>
+            <td>numbers = [1, 2, 3]</td>
+            <td># list</td>
+        </tr>
+        <tr>
+            <td>info = ("a", "b")</td>
+            <td># tuple</td>
+        </tr>
+        <tr>
+            <td>unique = {1, 2, 3}</td>
+            <td># set</td>
+        </tr>
+        <tr>
+            <td>person = {"name": "Sagar", "age": 25}</td>
+            <td># dict</td>
+        </tr>
+    </table> 
+
+<div>
+    <h3>Syntax:</h3>
+    <pre>
+        def function_name (parameters):
+            # code block
+    </pre>
+    <h3>Example:</h3>
+    <pre>
+        def greet(name):
+            message = "Hello," + name + "!"
+            return message
+
+        
+        result = greet("Sagar") 
+        print(result) # Output: Hello, Sagar!  
+    </pre>
+</div>
+<h2>Types of Functions:</h2>
+<ul>
+    <li>Built-in Functions</li>
+    <li>User-defined Functions</li>
+    <li>Lambda (Anonymous) Functions</li>
+</ul>
+
+
+<h2>Question:</h2>
+<p>What are Python Variables and how do you assign values to them?</p>
+<h2>Answer:</h2>
+<ul>
+    <li>Variables are used to store data values.</li>
+    <li>In Python, you do not need to declare the type of variable explicitly. You can assign a value directly to a variable.</li>
+    <li>Variables act as containers for data.</li>
+    <li>Python is dynamically typed.</li>
+    <li>No need to declare variable type.</li>
+</ul>
+<p>What is Control Flow in Python?</p>
+<h2>Answer:</h2>
+<ul>
+    <li>Control Flow refers to the order in which statements are executed in a program.</li>
+    <li>Python provides control flow statements to make decisions and repeat actions.</li>
+</ul>
+<h2>Types of Control Flow:</h2>
+<ul>
+    <li>Conditional Statements (if, elif, else)</li>
+    <li>Looping Statements (for, while)</li>
+    <li>Jump Statements (break, continue, pass)</li>
+</ul>
+<h2>Key Points:</h2>
+<ul>
+    <li>Control flow determines the path of execution.</li>
+    <li>if is used for conditions.</li>
+    <li>for and while are used for loops.</li>
+    <li>break, continue, and pass are loop control statements.</li>
+</ul>
+</body>
+</html>
